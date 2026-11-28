@@ -122,7 +122,7 @@
     }
   ],
   "category_cursor": 1,
-  "coverage_cursor": 212,
+  "coverage_cursor": 252,
   "coverage_jobs": [
     {
       "category_cursor": 19,
@@ -8522,7 +8522,7 @@
       "source_product_url": "https://www.ansargallery.com/en/deemah-marmo-cake-chocolate-40g-qatar-6285602012758"
     },
     {
-      "category_cursor": 11,
+      "category_cursor": 12,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -8547,7 +8547,9 @@
       ],
       "created_at": "2026-09-06T19:16:27.286475Z",
       "display_name": "Noor Gazal",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "International Food"
+      ],
       "key": "brand:noor-gazal",
       "kind": "brand",
       "last_error": null,
@@ -8600,7 +8602,7 @@
       "source_product_url": "https://www.ansargallery.com/en/chtaura-frozen-mango-400g-qatar-603388574035"
     },
     {
-      "category_cursor": 11,
+      "category_cursor": 12,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -8625,7 +8627,9 @@
       ],
       "created_at": "2026-09-06T23:59:46.649216Z",
       "display_name": "Mazola",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "International Food"
+      ],
       "key": "brand:mazola",
       "kind": "brand",
       "last_error": null,
@@ -8713,12 +8717,12 @@
         "Amada Biscuit Stix With Hazelnut Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/amada-biscuit-stix-with-hazelnut-milk-chocolate-32g-qatar-8691707140032"
     },
     {
-      "category_cursor": 11,
+      "category_cursor": 12,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -8743,7 +8747,9 @@
       ],
       "created_at": "2026-09-07T04:50:55.794482Z",
       "display_name": "Cadbury",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "International Food"
+      ],
       "key": "brand:cadbury",
       "kind": "brand",
       "last_error": null,
@@ -8789,7 +8795,7 @@
         "Cadbury Sandwich Snack Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/cadbury-sandwich-snack-milk-chocolate-22g-qatar-4002000002158"
     },
@@ -8800,7 +8806,9 @@
       ],
       "created_at": "2026-09-07T04:51:04.057109Z",
       "display_name": "Baladna Greek Style Yoghurt",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "Dairy - Egg & Cheese"
+      ],
       "key": "product_family:baladna-greek-style-yoghurt",
       "kind": "product_family",
       "last_error": null,
@@ -8848,7 +8856,7 @@
         "Delaviuda Bombones Avellana Hazelnut"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/delaviuda-bombones-avellana-hazelnut-chocolate-150g-qatar-8410223607726"
     },
@@ -8859,7 +8867,9 @@
       ],
       "created_at": "2026-09-07T04:52:00.995903Z",
       "display_name": "AL Maha Feta",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "Dairy - Egg & Cheese"
+      ],
       "key": "product_family:al-maha-feta",
       "kind": "product_family",
       "last_error": null,
@@ -8893,7 +8903,7 @@
       "source_product_url": "https://www.ansargallery.com/en/qualiko-frozen-whole-chicken-12kg-qatar-4820107352132"
     },
     {
-      "category_cursor": 11,
+      "category_cursor": 12,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -8918,7 +8928,9 @@
       ],
       "created_at": "2026-09-07T16:31:17.118339Z",
       "display_name": "Mehran",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "International Food"
+      ],
       "key": "brand:mehran",
       "kind": "brand",
       "last_error": null,
@@ -8964,7 +8976,7 @@
         "Kinder"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/kinder-chocolate-4x50g-qatar-8000500033784"
     },
@@ -8990,7 +9002,7 @@
       "source_product_url": "https://www.ansargallery.com/en/entaj-frozen-whole-chicken-700g-qatar-6281102720650"
     },
     {
-      "category_cursor": 10,
+      "category_cursor": 11,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9023,7 +9035,7 @@
         "Tiffany"
       ],
       "next_pages": {
-        "Bakery": 2,
+        "Bakery": 3,
         "Beverages": 3,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
@@ -9061,7 +9073,7 @@
         "Samanco"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/binggrae-samanco-chocolate-crunch-150ml-qatar-8801104666404"
     },
@@ -9101,7 +9113,7 @@
         "Eclairs Tifany Milk Cream"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/eclairs-tifany-milk-cream-chocolate-600g-qatar-6291003090967"
     },
@@ -9133,7 +9145,9 @@
       ],
       "created_at": "2026-09-08T04:46:36.775608Z",
       "display_name": "Dodoni Authentic Greek Feta",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "Dairy - Egg & Cheese"
+      ],
       "key": "product_family:dodoni-authentic-greek-feta",
       "kind": "product_family",
       "last_error": null,
@@ -9152,7 +9166,9 @@
       ],
       "created_at": "2026-09-08T04:46:53.630926Z",
       "display_name": "Ile De France Petit Brie",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "Dairy - Egg & Cheese"
+      ],
       "key": "product_family:ile-de-france-petit-brie",
       "kind": "product_family",
       "last_error": null,
@@ -9171,7 +9187,9 @@
       ],
       "created_at": "2026-09-08T04:47:02.270037Z",
       "display_name": "L'exquis Light Halloumi",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "Dairy - Egg & Cheese"
+      ],
       "key": "product_family:l-exquis-light-halloumi",
       "kind": "product_family",
       "last_error": null,
@@ -9184,7 +9202,7 @@
       "source_product_url": "https://www.ansargallery.com/en/l-exquis-light-halloumi-cheese-225g-qatar-5285001036363"
     },
     {
-      "category_cursor": 10,
+      "category_cursor": 11,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9217,7 +9235,7 @@
         "Foody's"
       ],
       "next_pages": {
-        "Bakery": 2,
+        "Bakery": 3,
         "Beverages": 3,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
@@ -9276,7 +9294,7 @@
         "Kitco Stix Lightly"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/kitco-stix-lightly-salted-45g-qatar-6271001310502"
     },
@@ -9302,7 +9320,7 @@
       "source_product_url": "https://www.ansargallery.com/en/ocean-fish-smoked-salmon-spiced-with-dill-lemon-100g-qatar-6300900220084"
     },
     {
-      "category_cursor": 10,
+      "category_cursor": 11,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9335,7 +9353,7 @@
         "Seara"
       ],
       "next_pages": {
-        "Bakery": 2,
+        "Bakery": 3,
         "Beverages": 3,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
@@ -9416,7 +9434,7 @@
         "Albadia Instant Flavored Drink Powder"
       ],
       "next_pages": {
-        "Beverages": 30
+        "Beverages": 31
       },
       "source_product_url": "https://www.ansargallery.com/en/albadia-instant-flavored-drink-powder-mango-500g-qatar-5065000241155"
     },
@@ -9435,7 +9453,7 @@
         "Amul Sugar Free Dark"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/amul-sugar-free-dark-chocolate-150g-qatar-8901262071048"
     },
@@ -9454,7 +9472,7 @@
         "Elit Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/elit-milk-chocolate-200g-qatar-8698701022104"
     },
@@ -9473,7 +9491,7 @@
         "Kagi Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/kagi-milk-chocolate-125g-qatar-7610046125655"
     },
@@ -9513,7 +9531,7 @@
         "Snips Baked Snacks Bread Chips Mixed"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/snips-baked-snacks-bread-chips-mixed-cheese-85g-qatar-5281128101694"
     },
@@ -11550,7 +11568,7 @@
       "last_error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
-  "last_completed_run_id": "f2cf70b6-2edf-422b-8373-7c154d75b4cf",
+  "last_completed_run_id": "8fbf2a1f-ffa8-43d0-bf94-daf78d33d982",
   "product_urls_inspected": [
     "https://www.ansargallery.com/en/aqua-gulf-bottled-drinking-water-24x200ml-qatar-6080401324206",
     "https://www.ansargallery.com/en/blue-diamond-long-life-chocolate-flavoured-almond-milk-1l-qatar-0041570120682",
@@ -15184,6 +15202,6 @@
     "https://www.ansargallery.com/en/gourmet-chicken-olives-mortedlla-500g-qatar-9624350000000",
     "https://www.ansargallery.com/en/gourmet-chicken-plain-mortadella-500g-qatar-9624340000000"
   ],
-  "updated_at": "2026-11-28T13:10:21.736166Z",
+  "updated_at": "2026-11-28T21:00:13.847358Z",
   "version": 2
 }

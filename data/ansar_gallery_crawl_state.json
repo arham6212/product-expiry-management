@@ -122,7 +122,7 @@
     }
   ],
   "category_cursor": 1,
-  "coverage_cursor": 260,
+  "coverage_cursor": 290,
   "coverage_jobs": [
     {
       "category_cursor": 0,
@@ -9834,7 +9834,7 @@
         "Today Almond Dragee with Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/today-almond-dragee-with-milk-chocolate-60g-qatar-6251100008456"
     },
@@ -9853,7 +9853,7 @@
         "Today Hazelnut Dragee with Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/today-hazelnut-dragee-with-milk-chocolate-60g-qatar-6251100008449"
     },
@@ -9872,7 +9872,7 @@
         "Daawat Basmati White Basmati Rice"
       ],
       "next_pages": {
-        "Dry Food": 32
+        "Dry Food": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/daawat-basmati-white-basmati-rice-original-5kg-qatar-8901537024090"
     },
@@ -9891,7 +9891,7 @@
         "Galaxy Flutes Cream"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/galaxy-flutes-cream-chocolate-22-5g-qatar-6221134010718"
     },
@@ -9917,7 +9917,7 @@
       "source_product_url": "https://www.ansargallery.com/en/americana-tender-chicken-breast-original-1000g-qatar-6281050214744"
     },
     {
-      "category_cursor": 11,
+      "category_cursor": 12,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9942,7 +9942,9 @@
       ],
       "created_at": "2026-09-09T11:32:14.505643Z",
       "display_name": "Prolife",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "International Food"
+      ],
       "key": "brand:prolife",
       "kind": "brand",
       "last_error": null,
@@ -9988,7 +9990,7 @@
         "Tabasco Ramen Instant Noodles Savory Spiced"
       ],
       "next_pages": {
-        "Dry Food": 32
+        "Dry Food": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/tabasco-ramen-instant-noodles-savory-spiced-beef-375g-qatar-5060670992376"
     },
@@ -10007,7 +10009,7 @@
         "Schweppes Tonic Water"
       ],
       "next_pages": {
-        "Beverages": 32
+        "Beverages": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/schweppes-tonic-water-zero-sugar-253ml-qatar-5449000342867"
     },
@@ -10131,7 +10133,7 @@
         "Quanta Almonday Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/quanta-almonday-milk-chocolate-12x35g-qatar-6291003078613"
     },
@@ -10150,7 +10152,7 @@
         "Mr Krisp Twist Lightly"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/mr-krisp-twist-lightly-salted-80g-qatar-6291028111029"
     },
@@ -10169,7 +10171,7 @@
         "Mr. Krisps Twist Lightly"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/mr-krisps-twist-lightly-salted-75g-qatar-6291028006028"
     },
@@ -10188,7 +10190,7 @@
         "Kinder Tronky"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/kinder-tronky-chocolate-18g-qatar-8000500384763"
     },
@@ -10207,7 +10209,7 @@
         "Toblerone Fruit And Nut"
       ],
       "next_pages": {
-        "Snacks & Candy": 32
+        "Snacks & Candy": 33
       },
       "source_product_url": "https://www.ansargallery.com/en/toblerone-fruit-nut-100g-qatar-7622300107949"
     },
@@ -10226,7 +10228,7 @@
         "Godiva Belgium Smooth & Cream Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/godiva-belgium-smooth-cream-milk-chocolate-90g-qatar-8690504154679"
     },
@@ -10245,7 +10247,7 @@
         "Valor Sugar Creamy 70% Dark Chocolate with a Filling with"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/valor-sugar-creamy-70-dark-chocolate-with-a-filling-with-orange-100g-qatar-8410109056525"
     },
@@ -10264,7 +10266,7 @@
         "Valor Sugar-Free 70% Dark"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/valor-sugar-free-70-dark-chocolate-100g-qatar-8410109050882"
     },
@@ -10283,7 +10285,7 @@
         "Amul Super Fruit"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/amul-super-fruit-chocolate-150g-qatar-8901262071109"
     },
@@ -10302,7 +10304,7 @@
         "McVities Digestive Cream Filled Wheat Biscuit"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/mcvities-digestive-cream-filled-wheat-biscuit-chocolate-40g-qatar-5000396044645"
     },
@@ -10321,7 +10323,7 @@
         "Doha Dates with"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/doha-dates-with-chocolate-400g-qatar-0604170032733"
     },
@@ -10340,7 +10342,7 @@
         "Galaxy Smooth Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/galaxy-smooth-milk-chocolate-3x80g-qatar-5255010298199"
     },
@@ -10359,7 +10361,7 @@
         "Ferrero Rocher Hazelnut"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/ferrero-rocher-hazelnut-chocolate-90g-qatar-8000500359488"
     },
@@ -10378,7 +10380,7 @@
         "Galaxy Smooth & Dark"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/galaxy-smooth-dark-chocolate-24x43g-qatar-6294001815259"
     },
@@ -10397,7 +10399,7 @@
         "Ion Dark Super"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/ion-dark-super-chocolate-90g-qatar-5201127039248"
     },
@@ -10416,7 +10418,7 @@
         "M M Crispy"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/m-m-crispy-chocolate-24x36g-qatar-5000159304238"
     },
@@ -10435,7 +10437,7 @@
         "Nestle Tola Crispy Wafer Covered in"
       ],
       "next_pages": {
-        "Snacks & Candy": 31
+        "Snacks & Candy": 32
       },
       "source_product_url": "https://www.ansargallery.com/en/nestle-tola-crispy-wafer-covered-in-chocolate-31g-qatar-6294003544690"
     },
@@ -11590,7 +11592,7 @@
       "last_error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
-  "last_completed_run_id": "77c4213d-6e19-4c50-8127-281cdc48eb0f",
+  "last_completed_run_id": "f9796a03-abde-4727-aa2b-08b6247f64bf",
   "product_urls_inspected": [
     "https://www.ansargallery.com/en/aqua-gulf-bottled-drinking-water-24x200ml-qatar-6080401324206",
     "https://www.ansargallery.com/en/blue-diamond-long-life-chocolate-flavoured-almond-milk-1l-qatar-0041570120682",
@@ -15224,6 +15226,6 @@
     "https://www.ansargallery.com/en/gourmet-chicken-olives-mortedlla-500g-qatar-9624350000000",
     "https://www.ansargallery.com/en/gourmet-chicken-plain-mortadella-500g-qatar-9624340000000"
   ],
-  "updated_at": "2026-12-03T19:35:57.075675Z",
+  "updated_at": "2026-12-04T10:18:32.165165Z",
   "version": 2
 }

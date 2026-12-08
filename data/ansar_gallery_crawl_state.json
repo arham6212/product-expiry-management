@@ -122,7 +122,7 @@
     }
   ],
   "category_cursor": 1,
-  "coverage_cursor": 18,
+  "coverage_cursor": 48,
   "coverage_jobs": [
     {
       "category_cursor": 2,
@@ -1051,7 +1051,7 @@
       "source_product_url": "https://www.ansargallery.com/en/awafi-170g-full-fat-yoghurt-qatar-6291107055022"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1092,7 +1092,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1108,7 +1108,7 @@
       "source_product_url": "https://www.ansargallery.com/en/hershey-s-genuine-chocolate-syrup-650g-qatar-034000312283"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1149,7 +1149,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1165,7 +1165,7 @@
       "source_product_url": "https://www.ansargallery.com/en/americana-beef-burger-arabic-spices-1344g-qatar-6281050113177"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1206,7 +1206,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1222,7 +1222,7 @@
       "source_product_url": "https://www.ansargallery.com/en/baladna-high-proteain-plain-yoghurt-drink-360ml-qatar-6300900237938"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1263,7 +1263,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1279,7 +1279,7 @@
       "source_product_url": "https://www.ansargallery.com/en/ambi-pur-glass-cleaner-500ml-qatar-5283000401014"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1320,7 +1320,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1336,7 +1336,7 @@
       "source_product_url": "https://www.ansargallery.com/en/britannia-milk-rusk-310g-qatar-8901063136762"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1377,7 +1377,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1414,7 +1414,7 @@
       "source_product_url": "https://www.ansargallery.com/en/mazzraty-pro-high-protein-milk-chocolate-360ml-qatar-6300900362449"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1455,7 +1455,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1530,7 +1530,7 @@
       "source_product_url": null
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1571,7 +1571,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1587,7 +1587,7 @@
       "source_product_url": "https://www.ansargallery.com/en/amul-pasteurized-salted-butter-500g-qatar-8901262010023"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1628,7 +1628,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1644,7 +1644,7 @@
       "source_product_url": "https://www.ansargallery.com/en/al-wazir-2l-olive-pomace-oil-qatar-8428483200137"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1685,7 +1685,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1701,7 +1701,7 @@
       "source_product_url": "https://www.ansargallery.com/en/bayara-caraway-200g-qatar-3434410002694"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1742,7 +1742,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1779,7 +1779,7 @@
       "source_product_url": "https://www.ansargallery.com/en/a-saffa-whole-frozen-chicken-1100g-qatar-6291101360030"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1820,7 +1820,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1836,7 +1836,7 @@
       "source_product_url": "https://www.ansargallery.com/en/anchor-fortified-full-cream-milk-powder-900g-qatar-9415007017134"
     },
     {
-      "category_cursor": 1,
+      "category_cursor": 2,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1877,7 +1877,7 @@
         "Coffee & Tea": 3,
         "Condiments & Seasoning": 3,
         "Cooking & Baking": 3,
-        "Dairy - Egg & Cheese": 3,
+        "Dairy - Egg & Cheese": 4,
         "Delicatessen": 3,
         "Disposable & Storage": 3,
         "Dry & Natural Foods": 3,
@@ -1893,7 +1893,7 @@
       "source_product_url": "https://www.ansargallery.com/en/queen-light-meat-tuna-flakes-in-sunflower-oil-185g-qatar-8850231756960"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1928,7 +1928,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -1951,7 +1951,7 @@
       "source_product_url": "https://www.ansargallery.com/en/coca-cola-soft-drink-can-150ml-qatar-54491014"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -1985,7 +1985,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2008,7 +2008,7 @@
       "source_product_url": "https://www.ansargallery.com/en/schweppes-soda-water-150ml-qatar-54491007"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2042,7 +2042,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2065,7 +2065,7 @@
       "source_product_url": "https://www.ansargallery.com/en/qbake-brown-bread-medium-650g-qatar-6253808660295"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2099,7 +2099,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2122,7 +2122,7 @@
       "source_product_url": "https://www.ansargallery.com/en/kdd-lulu-vanilla-chocolate-with-almond-ice-cream-stick-62-5ml-qatar-6271002320913"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2156,7 +2156,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2179,7 +2179,7 @@
       "source_product_url": "https://www.ansargallery.com/en/red-bull-sugar-free-energy-drink-4x250ml-qatar-9002490200381"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2213,7 +2213,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2236,7 +2236,7 @@
       "source_product_url": "https://www.ansargallery.com/en/al-shamal-pure-drinking-water-24x225ml-qatar-7798049258294"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2270,7 +2270,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2293,7 +2293,7 @@
       "source_product_url": "https://www.ansargallery.com/en/al-maha-1kg-full-fat-yoghurt-qatar-9504000172619"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2327,7 +2327,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2371,7 +2371,7 @@
       "source_product_url": "https://www.ansargallery.com/en/5-star-peanut-butter-chocolate-340g-qatar-8908004415108"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2405,7 +2405,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2428,7 +2428,7 @@
       "source_product_url": "https://www.ansargallery.com/en/loacker-gardena-hazelnut-milk-chocolate-coated-wafers-5x38g-qatar-8000380005284"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2462,7 +2462,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -2506,7 +2506,7 @@
       "source_product_url": "https://www.ansargallery.com/en/al-rifai-pistachio-salted-180g-qatar-6271100040010"
     },
     {
-      "category_cursor": 0,
+      "category_cursor": 1,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -2540,7 +2540,7 @@
       ],
       "next_pages": {
         "Bakery": 3,
-        "Beverages": 3,
+        "Beverages": 4,
         "Breakfast Food": 3,
         "Canned & Jarred Food": 3,
         "Cleaning & Laundry": 3,
@@ -11596,7 +11596,7 @@
       "last_error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
-  "last_completed_run_id": "50c5e4d6-df9c-428b-a279-fbef044847fe",
+  "last_completed_run_id": "fbc1b355-052e-43ca-95a3-bdf97f062137",
   "product_urls_inspected": [
     "https://www.ansargallery.com/en/aqua-gulf-bottled-drinking-water-24x200ml-qatar-6080401324206",
     "https://www.ansargallery.com/en/blue-diamond-long-life-chocolate-flavoured-almond-milk-1l-qatar-0041570120682",
@@ -15234,8 +15234,13 @@
     "https://www.ansargallery.com/en/mr-muscle-advanced-power-bathroom-cleaner-750ml-qatar-5000204133929",
     "https://www.ansargallery.com/en/clorox-disinfecting-wipes-crisp-lemon-35-wet-wipes-qatar-044600015941",
     "https://www.ansargallery.com/en/jif-ultra-fast-500ml-ev-w-spry-qatar-8690637852145",
-    "https://www.ansargallery.com/en/clorox-disinfecting-wipes-fresh-scent-1x35-pieces-qatar-044600015934"
+    "https://www.ansargallery.com/en/clorox-disinfecting-wipes-fresh-scent-1x35-pieces-qatar-044600015934",
+    "https://www.ansargallery.com/en/anchor-milk-powder-400g-qatar-9415007015758",
+    "https://www.ansargallery.com/en/kdd-tomato-juice-1l-qatar-6271002204114",
+    "https://www.ansargallery.com/en/al-maha-mango-uht-drink-200ml-qatar-9504000286422",
+    "https://www.ansargallery.com/en/al-maha-orange-uht-drink-200ml-qatar-9504000286392",
+    "https://www.ansargallery.com/en/al-maha-pomegranate-drink-200ml-qatar-9504000286446"
   ],
-  "updated_at": "2026-12-08T03:36:44.874239Z",
+  "updated_at": "2026-12-08T15:37:34.560142Z",
   "version": 2
 }

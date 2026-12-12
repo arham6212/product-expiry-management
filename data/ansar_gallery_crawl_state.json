@@ -27,7 +27,7 @@
     {
       "exhausted": false,
       "name": "Cooking & Baking",
-      "next_page": 42,
+      "next_page": 44,
       "url": "https://www.ansargallery.com/en/grocery/cooking-baking-products"
     },
     {
@@ -122,7 +122,7 @@
     }
   ],
   "category_cursor": 1,
-  "coverage_cursor": 254,
+  "coverage_cursor": 287,
   "coverage_jobs": [
     {
       "category_cursor": 2,
@@ -9651,7 +9651,7 @@
       "source_product_url": "https://www.ansargallery.com/en/foster-clark-brownie-mix-chocolate-500g-qatar-5352101007903"
     },
     {
-      "category_cursor": 13,
+      "category_cursor": 14,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9702,7 +9702,7 @@
         "Frozen Food": 3,
         "Grab & Go": 2,
         "Healthy & Organic Foods": 2,
-        "Ice Cream": 2,
+        "Ice Cream": 3,
         "International Food": 2,
         "Produce": 2,
         "Snacks & Candy": 3
@@ -9710,7 +9710,7 @@
       "source_product_url": "https://www.ansargallery.com/en/rs-refined-olive-pomace-oil-blended-with-extra-virgin-500ml-qatar-8420701103206"
     },
     {
-      "category_cursor": 13,
+      "category_cursor": 14,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9761,7 +9761,7 @@
         "Frozen Food": 3,
         "Grab & Go": 2,
         "Healthy & Organic Foods": 2,
-        "Ice Cream": 2,
+        "Ice Cream": 3,
         "International Food": 2,
         "Produce": 2,
         "Snacks & Candy": 3
@@ -9769,7 +9769,7 @@
       "source_product_url": "https://www.ansargallery.com/en/hellmanns-tomato-ketchup-500g-qatar-6281006824089"
     },
     {
-      "category_cursor": 13,
+      "category_cursor": 14,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9820,7 +9820,7 @@
         "Frozen Food": 3,
         "Grab & Go": 2,
         "Healthy & Organic Foods": 2,
-        "Ice Cream": 2,
+        "Ice Cream": 3,
         "International Food": 2,
         "Produce": 2,
         "Snacks & Candy": 3
@@ -9842,7 +9842,7 @@
         "Today Almond Dragee with Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/today-almond-dragee-with-milk-chocolate-60g-qatar-6251100008456"
     },
@@ -9861,7 +9861,7 @@
         "Today Hazelnut Dragee with Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/today-hazelnut-dragee-with-milk-chocolate-60g-qatar-6251100008449"
     },
@@ -9872,7 +9872,9 @@
       ],
       "created_at": "2026-09-09T06:27:30.541353Z",
       "display_name": "Daawat Basmati White Basmati Rice",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "Dry Food"
+      ],
       "key": "product_family:daawat-basmati-white-basmati-rice",
       "kind": "product_family",
       "last_error": null,
@@ -9899,7 +9901,7 @@
         "Galaxy Flutes Cream"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/galaxy-flutes-cream-chocolate-22-5g-qatar-6221134010718"
     },
@@ -9925,7 +9927,7 @@
       "source_product_url": "https://www.ansargallery.com/en/americana-tender-chicken-breast-original-1000g-qatar-6281050214744"
     },
     {
-      "category_cursor": 13,
+      "category_cursor": 14,
       "category_names": [
         "Beverages",
         "Dairy - Egg & Cheese",
@@ -9976,7 +9978,7 @@
         "Frozen Food": 3,
         "Grab & Go": 2,
         "Healthy & Organic Foods": 2,
-        "Ice Cream": 2,
+        "Ice Cream": 3,
         "International Food": 2,
         "Produce": 2,
         "Snacks & Candy": 3
@@ -9990,7 +9992,9 @@
       ],
       "created_at": "2026-09-09T11:32:22.720126Z",
       "display_name": "Tabasco Ramen Instant Noodles Savory Spiced",
-      "exhausted_categories": [],
+      "exhausted_categories": [
+        "Dry Food"
+      ],
       "key": "product_family:tabasco-ramen-instant-noodles-savory-spiced",
       "kind": "product_family",
       "last_error": null,
@@ -10017,7 +10021,7 @@
         "Schweppes Tonic Water"
       ],
       "next_pages": {
-        "Beverages": 34
+        "Beverages": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/schweppes-tonic-water-zero-sugar-253ml-qatar-5449000342867"
     },
@@ -10141,7 +10145,7 @@
         "Quanta Almonday Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/quanta-almonday-milk-chocolate-12x35g-qatar-6291003078613"
     },
@@ -10160,7 +10164,7 @@
         "Mr Krisp Twist Lightly"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/mr-krisp-twist-lightly-salted-80g-qatar-6291028111029"
     },
@@ -10179,7 +10183,7 @@
         "Mr. Krisps Twist Lightly"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/mr-krisps-twist-lightly-salted-75g-qatar-6291028006028"
     },
@@ -10198,7 +10202,7 @@
         "Kinder Tronky"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/kinder-tronky-chocolate-18g-qatar-8000500384763"
     },
@@ -10217,7 +10221,7 @@
         "Toblerone Fruit And Nut"
       ],
       "next_pages": {
-        "Snacks & Candy": 34
+        "Snacks & Candy": 35
       },
       "source_product_url": "https://www.ansargallery.com/en/toblerone-fruit-nut-100g-qatar-7622300107949"
     },
@@ -10236,7 +10240,7 @@
         "Godiva Belgium Smooth & Cream Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/godiva-belgium-smooth-cream-milk-chocolate-90g-qatar-8690504154679"
     },
@@ -10255,7 +10259,7 @@
         "Valor Sugar Creamy 70% Dark Chocolate with a Filling with"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/valor-sugar-creamy-70-dark-chocolate-with-a-filling-with-orange-100g-qatar-8410109056525"
     },
@@ -10274,7 +10278,7 @@
         "Valor Sugar-Free 70% Dark"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/valor-sugar-free-70-dark-chocolate-100g-qatar-8410109050882"
     },
@@ -10293,7 +10297,7 @@
         "Amul Super Fruit"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/amul-super-fruit-chocolate-150g-qatar-8901262071109"
     },
@@ -10312,7 +10316,7 @@
         "McVities Digestive Cream Filled Wheat Biscuit"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/mcvities-digestive-cream-filled-wheat-biscuit-chocolate-40g-qatar-5000396044645"
     },
@@ -10331,7 +10335,7 @@
         "Doha Dates with"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/doha-dates-with-chocolate-400g-qatar-0604170032733"
     },
@@ -10350,7 +10354,7 @@
         "Galaxy Smooth Milk"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/galaxy-smooth-milk-chocolate-3x80g-qatar-5255010298199"
     },
@@ -10369,7 +10373,7 @@
         "Ferrero Rocher Hazelnut"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/ferrero-rocher-hazelnut-chocolate-90g-qatar-8000500359488"
     },
@@ -10388,7 +10392,7 @@
         "Galaxy Smooth & Dark"
       ],
       "next_pages": {
-        "Snacks & Candy": 33
+        "Snacks & Candy": 34
       },
       "source_product_url": "https://www.ansargallery.com/en/galaxy-smooth-dark-chocolate-24x43g-qatar-6294001815259"
     },
@@ -11944,7 +11948,7 @@
       "last_error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
-  "last_completed_run_id": "0595c3c8-76cc-4a7f-a465-2478d1aeedb7",
+  "last_completed_run_id": "a478894c-c9bb-41cf-ba7b-33b72fb1b7e9",
   "product_urls_inspected": [
     "https://www.ansargallery.com/en/aqua-gulf-bottled-drinking-water-24x200ml-qatar-6080401324206",
     "https://www.ansargallery.com/en/blue-diamond-long-life-chocolate-flavoured-almond-milk-1l-qatar-0041570120682",
@@ -15739,8 +15743,58 @@
     "https://www.ansargallery.com/en/hana-black-eye-beans-1kg-qatar-2019000080112",
     "https://www.ansargallery.com/en/laffan-masoor-dal-1kg-qatar-92039011000",
     "https://www.ansargallery.com/en/rajwa-besan-chickpea-powder-1-5kg-qatar-90552226345",
-    "https://www.ansargallery.com/en/rajwa-fryums-150g-qatar-8816013643355"
+    "https://www.ansargallery.com/en/rajwa-fryums-150g-qatar-8816013643355",
+    "https://www.ansargallery.com/en/fortune-sunflower-cooking-oil-5l-qatar-8906008812183",
+    "https://www.ansargallery.com/en/haira-idly-rice-2kg-qatar-8904358326633",
+    "https://www.ansargallery.com/en/punjab-garden-supreme-basmati-rice-2kg-qatar-815234000395",
+    "https://www.ansargallery.com/en/qbake-bread-crumbs-400g-qatar-6253808661490",
+    "https://www.ansargallery.com/en/shurooq-pure-sunflower-oil-1-5l-qatar-6291003303845",
+    "https://www.ansargallery.com/en/tej-premium-virgin-indian-mustard-oil-475ml-qatar-8902089010050",
+    "https://www.ansargallery.com/en/tez-mustard-oil-200ml-qatar-8902089010043",
+    "https://www.ansargallery.com/en/tez-premium-virgin-indian-mustard-oil-950ml-qatar-8902089010067",
+    "https://www.ansargallery.com/en/zain-fine-white-sugar-1kg-qatar-9504000063238",
+    "https://www.ansargallery.com/en/bayara-pistachio-powder-150g-qatar-6291106441260",
+    "https://www.ansargallery.com/en/kent-boringer-kakao-cocoa-25g-qatar-8694587102305",
+    "https://www.ansargallery.com/en/kenton-baking-soda-400g-qatar-8690547194557",
+    "https://www.ansargallery.com/en/kenton-corn-starch-200g-qatar-8690547021082",
+    "https://www.ansargallery.com/en/kenton-lemon-supreme-moist-cake-mix-500g-qatar-8690547194359",
+    "https://www.ansargallery.com/en/kenton-orange-supreme-moist-cake-mix-500g-qatar-8690547194366",
+    "https://www.ansargallery.com/en/kenton-strawberry-supreme-moist-cake-mix-500g-qatar-8690547194373",
+    "https://www.ansargallery.com/en/keto-licious-lupin-flavour-454g-qatar-6223012290014",
+    "https://www.ansargallery.com/en/keto-licious-pancake-mix-454g-qatar-6223012290076",
+    "https://www.ansargallery.com/en/keto-licious-pizza-crust-mix-454g-qatar-6223012290069",
+    "https://www.ansargallery.com/en/keto-licious-vital-wheat-gluten-454g-qatar-6223012290045",
+    "https://www.ansargallery.com/en/knorr-cream-of-tomato-soup-69g-qatar-8683130011461",
+    "https://www.ansargallery.com/en/knorr-lentil-soup-80g-qatar-8683130050323",
+    "https://www.ansargallery.com/en/noor-gazal-coconut-powder-500g-qatar-6294003005399",
+    "https://www.ansargallery.com/en/noor-gazal-foul-split-1kg-qatar-6294003019105",
+    "https://www.ansargallery.com/en/noor-gazal-foul-split-500g-qatar-6294003019112",
+    "https://www.ansargallery.com/en/noor-gazal-green-peas-1kg-qatar-6294003002398",
+    "https://www.ansargallery.com/en/noor-gazal-horse-gram-500g-qatar-6294003006419",
+    "https://www.ansargallery.com/en/noor-gazal-kerala-beans-1kg-qatar-6294003002770",
+    "https://www.ansargallery.com/en/noor-gazal-masoor-dal-1kg-qatar-6294003002435",
+    "https://www.ansargallery.com/en/noor-gazal-masoor-dal-1kg-qatar-6294003019181",
+    "https://www.ansargallery.com/en/noor-gazal-masoor-dal-1kg-qatar-6294003019235",
+    "https://www.ansargallery.com/en/noor-gazal-masoor-dal-500g-qatar-6294003002459",
+    "https://www.ansargallery.com/en/noor-gazal-masoor-guata-500g-qatar-6294003019167",
+    "https://www.ansargallery.com/en/noor-gazal-matar-dal-1kg-qatar-6294003013080",
+    "https://www.ansargallery.com/en/noor-gazal-mix-dal-500g-qatar-6294003019204",
+    "https://www.ansargallery.com/en/noor-gazal-mung-dal-1kg-qatar-6294003002626",
+    "https://www.ansargallery.com/en/noor-gazal-mung-dal-500g-qatar-6294003002640",
+    "https://www.ansargallery.com/en/noor-gazal-mung-split-1kg-qatar-6294003002534",
+    "https://www.ansargallery.com/en/noor-gazal-mung-whole-1kg-qatar-6294003002572",
+    "https://www.ansargallery.com/en/noor-gazal-mung-whole-500g-qatar-6294003005771",
+    "https://www.ansargallery.com/en/noor-gazal-red-kidney-beans-1kg-qatar-6294003002688",
+    "https://www.ansargallery.com/en/noor-gazal-soya-meat-200g-qatar-6294003008116",
+    "https://www.ansargallery.com/en/noor-gazal-toor-dal-1kg-qatar-6294003002824",
+    "https://www.ansargallery.com/en/noor-gazal-urid-dal-1kg-qatar-6294003002886",
+    "https://www.ansargallery.com/en/noor-gazal-urid-split-1kg-qatar-6294003003098",
+    "https://www.ansargallery.com/en/noor-gazal-urid-whole-black-500g-qatar-6294003018504",
+    "https://www.ansargallery.com/en/shaik-al-kar-soup-starter-1kg-qatar-6253011503457",
+    "https://www.ansargallery.com/en/yasmeen-orotti-powder-1kg-qatar-7860123462108",
+    "https://www.ansargallery.com/en/lucky-platinum-parboiled-rice-500g-qatar-9309980000000",
+    "https://www.ansargallery.com/en/basmati-rice-500g-qatar-9309920000000"
   ],
-  "updated_at": "2026-12-11T12:12:58.385693Z",
+  "updated_at": "2026-12-12T05:57:24.478741Z",
   "version": 2
 }
